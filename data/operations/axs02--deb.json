@@ -16929,8 +16929,8 @@
     "next_amortization_amount": 287940.91,
     "last_event_date": "16/11/2026",
     "final_balance": 0.0,
-    "duration_years": 5.246921935789092,
-    "wal_years": 5.956916112278866
+    "duration_years": 5.227756980279166,
+    "wal_years": 5.937751156768938
   },
   "timeline": [
     {
@@ -38048,8 +38048,8 @@
         "next_amortization_amount": 612052.97,
         "last_event_date": "16/11/2026",
         "final_balance": 0.0,
-        "duration_years": 5.246921935431651,
-        "wal_years": 5.9569161113760645
+        "duration_years": 5.227756979921727,
+        "wal_years": 5.937751155866138
       },
       "timeline": [
         {
@@ -55127,8 +55127,8 @@
         "next_amortization_amount": 324112.06,
         "last_event_date": "16/11/2026",
         "final_balance": 0.0,
-        "duration_years": 5.246921935114103,
-        "wal_years": 5.95691611057402
+        "duration_years": 5.227756979604179,
+        "wal_years": 5.937751155064091
       },
       "timeline": [
         {
@@ -72368,8 +72368,8 @@
         "next_amortization_amount": 287940.91,
         "last_event_date": "16/11/2026",
         "final_balance": 0.0,
-        "duration_years": 5.246921935789092,
-        "wal_years": 5.956916112278866
+        "duration_years": 5.227756980279166,
+        "wal_years": 5.937751156768938
       },
       "timeline": [
         {
@@ -72686,9 +72686,9 @@
       "label": "AXS Goiás",
       "full_name": "AXS Goias - Emissao 1 / Serie UNICA",
       "current_balance": 253708430.26,
-      "next_payment_amount": 13132474.07,
-      "total_interest": 338351400.0500001,
-      "total_amortization": 416303142.0,
+      "next_payment_amount": 13131165.66,
+      "total_interest": 338854266.66999996,
+      "total_amortization": 417007045.5,
       "event_count": 35,
       "indexer": "IPCA + 10,40%",
       "badge": "DEB"
@@ -72698,9 +72698,9 @@
       "label": "AXS 11",
       "full_name": "AXS 11 - Emissao 1 / Serie UNICA",
       "current_balance": 195152743.47,
-      "next_payment_amount": 14752670.13,
-      "total_interest": 249104912.79999998,
-      "total_amortization": 328004194.2200001,
+      "next_payment_amount": 14764076.11,
+      "total_interest": 249489716.30999997,
+      "total_amortization": 328558014.52000004,
       "event_count": 32,
       "indexer": "IPCA + 10,74%",
       "badge": "DEB"
@@ -72711,8 +72711,8 @@
       "full_name": "AXS III - Emissao 78 / Serie UNICA",
       "current_balance": 154265317.88,
       "next_payment_amount": 1806029.89,
-      "total_interest": 177878307.67,
-      "total_amortization": 224235899.48000008,
+      "total_interest": 178031531.19000003,
+      "total_amortization": 224566737.17999992,
       "event_count": 168,
       "indexer": "IPCA + 11%",
       "badge": "CRI"
@@ -72723,8 +72723,8 @@
       "full_name": "AXS 4 - Emissao 139 / Serie UNICA",
       "current_balance": 147895963.17,
       "next_payment_amount": 1981904.03,
-      "total_interest": 163433345.64000008,
-      "total_amortization": 216065870.95999995,
+      "total_interest": 163582597.57,
+      "total_amortization": 216378800.57999986,
       "event_count": 168,
       "indexer": "IPCA + 11%",
       "badge": "CRI"
@@ -72734,9 +72734,9 @@
       "label": "AXS 08",
       "full_name": "AXS 08 - Emissao 1 / Serie UNICA",
       "current_balance": 128255198.72,
-      "next_payment_amount": 7637700.54,
-      "total_interest": 178614143.02,
-      "total_amortization": 209026031.33999997,
+      "next_payment_amount": 7636939.59,
+      "total_interest": 178843009.71,
+      "total_amortization": 209357031.99999997,
       "event_count": 34,
       "indexer": "IPCA + 11%",
       "badge": "DEB"
@@ -72746,9 +72746,9 @@
       "label": "AXS 01",
       "full_name": "AXS 01 - Refi / 2 Series",
       "current_balance": 115895157.4,
-      "next_payment_amount": 8643100.940000001,
-      "total_interest": 158630028.33999997,
-      "total_amortization": 216784609.48000002,
+      "next_payment_amount": 8651826.39,
+      "total_interest": 158883665.59999996,
+      "total_amortization": 217157934.7,
       "event_count": 32,
       "indexer": "IPCA + 9,35% / 10,97%",
       "badge": "DEB"
@@ -72758,9 +72758,9 @@
       "label": "AXS 09",
       "full_name": "AXS ENERGIA 09 - Emissao 1 / Serie UNICA",
       "current_balance": 108094806.17,
-      "next_payment_amount": 8857676.16,
-      "total_interest": 112981650.92,
-      "total_amortization": 157879325.53,
+      "next_payment_amount": 8865143.79,
+      "total_interest": 113127286.07000004,
+      "total_amortization": 158129379.39,
       "event_count": 28,
       "indexer": "IPCA + 10,98%",
       "badge": "DEB"
@@ -72770,9 +72770,9 @@
       "label": "AXS 05",
       "full_name": "AXS 05 - 2a Emissao / 2 Series",
       "current_balance": 91879049.33,
-      "next_payment_amount": 8168003.9,
-      "total_interest": 113145734.87,
-      "total_amortization": 164970599.42999998,
+      "next_payment_amount": 8176249.79,
+      "total_interest": 113324866.11,
+      "total_amortization": 165249642.16,
       "event_count": 32,
       "indexer": "IPCA + 9,47% / 10,97%",
       "badge": "DEB"
@@ -72794,9 +72794,9 @@
       "label": "AXS 07",
       "full_name": "AXS VII - Emissao 1 / Serie UNICA",
       "current_balance": 70586704.19,
-      "next_payment_amount": 1328164.78,
-      "total_interest": 47648618.28999999,
-      "total_amortization": 97022392.98000002,
+      "next_payment_amount": 1328032.45,
+      "total_interest": 47680953.30000001,
+      "total_amortization": 97137556.03999998,
       "event_count": 119,
       "indexer": "IPCA + 10,50%",
       "badge": "DEB"
@@ -72818,14 +72818,14 @@
       "label": "AXS 06",
       "full_name": "AXS 06 - Emissao 2 / Serie UNICA",
       "current_balance": 32191278.53,
-      "next_payment_amount": 1953180.35,
-      "total_interest": 51277060.910000004,
-      "total_amortization": 62740544.8,
+      "next_payment_amount": 1955152.16,
+      "total_interest": 51359854.210000016,
+      "total_amortization": 62849074.559999995,
       "event_count": 34,
       "indexer": "IPCA + 10,38%",
       "badge": "DEB"
     }
   ],
-  "generated_at": "30/11/2026 22:59:00",
-  "generated_at_iso": "2026-11-30T22:59:00"
+  "generated_at": "07/12/2026 23:26:47",
+  "generated_at_iso": "2026-12-07T23:26:47"
 }
